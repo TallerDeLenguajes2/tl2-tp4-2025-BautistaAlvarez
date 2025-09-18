@@ -1,0 +1,6 @@
+[
+    { "id": 1, "nombre": "Juan Perez", "direccion": "Calle 123", "telefono": 381111111 },
+    { "id": 2, "nombre": "Maria Gomez", "direccion": "Calle 456", "telefono": 381222222 },
+    { "id": 3, "nombre": "Pedro Ruiz", "direccion": "Calle 789", "telefono": 381333333 }
+  ]
+  
