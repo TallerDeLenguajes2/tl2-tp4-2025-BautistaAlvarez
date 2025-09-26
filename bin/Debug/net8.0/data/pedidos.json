@@ -1,0 +1,4 @@
+[
+    {"nro": 1, "obs": "Auto", "Cliente": {"nombre": "Lorena", "direccion": "roca 300", "telefono": 3812223312, "datosRefDireccion": "Depto F"}},
+    {"nro": 2, "obs": "Moto", "Cliente": {"nombre": "Ema", "direccion": "roca 500", "telefono": 3812223982, "datosRefDireccion": "Depto G"}}
+]

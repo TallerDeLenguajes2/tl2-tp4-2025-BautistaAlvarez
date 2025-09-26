@@ -1,0 +1,60 @@
+{
+  "Nombre": "RapidoYa",
+  "Telefono": 381555666,
+  "Listado": [
+    {
+      "Id": 1,
+      "Nombre": "Juan Perez",
+      "Direccion": "Calle 123",
+      "Telefono": 381111111
+    },
+    {
+      "Id": 2,
+      "Nombre": "Maria Gomez",
+      "Direccion": "Calle 456",
+      "Telefono": 381222222
+    },
+    {
+      "Id": 3,
+      "Nombre": "Pedro Ruiz",
+      "Direccion": "Calle 789",
+      "Telefono": 381333333
+    }
+  ],
+  "ListaPedidos": [
+    {
+      "Nro": 1,
+      "Obs": "Puete piedroso",
+      "Cliente": {
+        "Nombre": "Romina",
+        "Direccion": "Calle 295",
+        "Telefono": 3815382455,
+        "DatosRefDireccion": "Depto E"
+      },
+      "Estado": 1,
+      "Cadete": {
+        "Id": 2,
+        "Nombre": "Maria Gomez",
+        "Direccion": "Calle 456",
+        "Telefono": 381222222
+      }
+    },
+    {
+      "Nro": 2,
+      "Obs": "Puete piedroso",
+      "Cliente": {
+        "Nombre": "Romina",
+        "Direccion": "Calle 295",
+        "Telefono": 3815382455,
+        "DatosRefDireccion": "Depto E"
+      },
+      "Estado": 1,
+      "Cadete": {
+        "Id": 3,
+        "Nombre": "Pedro Ruiz",
+        "Direccion": "Calle 789",
+        "Telefono": 381333333
+      }
+    }
+  ]
+}

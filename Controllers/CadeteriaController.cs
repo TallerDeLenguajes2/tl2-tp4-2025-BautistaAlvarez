@@ -7,6 +7,21 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
     [Route("api/[controller]")]
     public class ClienteController : ControllerBase
     {
+        private Cadeteria cadeteria;
+        private AccesoADatosCadeteria ADCadeteria;
+        private AccesoADatosCadetes ADCadetes;
+        private AccesoADatosPedidos ADPedidos;
+
+        public ClienteController(){//constructor
+            ADCadeteria = new AccesoADatosCadeteria();
+            ADCadetes = new AccesoADatosCadetes();
+            ADPedidos = new AccesoADatosPedidos();
+
+            cadeteria = ADCadeteria.Obtener();
+            cadeteria.SetListaCadetes(ADCadetes.Obtener());
+            cadeteria.SetListaPedidos(ADPedidos.Obtener());
+        }
+        /* //tp4 cargar
         private AccesoADatosJason accesoADatosJason;
         private string pathCadeteria;
         private string pathCadetes;
@@ -22,7 +37,7 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
         {
             Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria);
             return Ok(cadeteria);
-        }
+        }tp4 */
         /*
         public static List<Cliente> Clientes = new List<Cliente>
         {
@@ -50,28 +65,28 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
         [HttpGet("cadetes")]
         public IActionResult GetCadetes()
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            
             return Ok(cadeteria.Listado);
         }
-
         [HttpGet("pedidos")]
         public IActionResult GetPedidos()
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
             return Ok(cadeteria.ListaPedidos);
         }
 
         [HttpGet("informe")]//revisar
         public IActionResult GetInforme()
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
             return Ok(cadeteria.GenerarInforme());
         }
 
         [HttpPost("agregar")]
-        public IActionResult AgregarPedido(Pedido pedido)
+        public IActionResult AgregarPedido(Pedido pedido) //parece que aqui hay que pasar los datos del pedido y no un dato del tipo pedido
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
             if (pedido == null)
                 return BadRequest("Pedido invalido");
 
@@ -79,10 +94,12 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
                 return BadRequest("Ya existe el pedido");
             pedido.CambiarEstado(EstadoPedido.Pendiente);//aseguro que cuando llegue el pedido este en pendiente
             cadeteria.ListaPedidos.Add(pedido);
-            accesoADatosJason.GuardarCadeteria(pathCadeteria,cadeteria);
+            ADPedidos.Guardar(cadeteria.ListaPedidos);
+            //accesoADatosJason.GuardarCadeteria(pathCadeteria,cadeteria);
             return Created($"api/cliente/pedidos/{pedido.Nro}", pedido);
         }
 
+/*
         [HttpPut("asignar")]//revisar
         public IActionResult AsignarPedido(int idPedido, int idCadete)
         {
@@ -134,6 +151,7 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
             accesoADatosJason.GuardarCadeteria(pathCadeteria, cadeteria);
             return Ok(pedido);
         }
+        */
     }
 }
 

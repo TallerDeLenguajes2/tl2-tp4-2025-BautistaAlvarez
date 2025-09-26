@@ -24,6 +24,10 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models{
             this.Listado = Listado;
         }
 
+        public void SetListaPedidos(List<Pedido> ListaPedidos){
+            this.ListaPedidos = ListaPedidos;
+        }
+
         //constructor
         [JsonConstructor]
         public Cadeteria(string nombre, long telefono, List<Cadete> listado, List<Pedido> listaPedidos)//los parametros de entrada deben ser igual a las propiedaes solo que en minusculas, si tengo Nombre debe llegar nombre

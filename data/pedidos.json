@@ -1,0 +1,38 @@
+[
+  {
+    "Nro": 1,
+    "Obs": "Auto",
+    "Cliente": {
+      "Nombre": "Lorena",
+      "Direccion": "roca 300",
+      "Telefono": 3812223312,
+      "DatosRefDireccion": "Depto F"
+    },
+    "Estado": 0,
+    "Cadete": null
+  },
+  {
+    "Nro": 2,
+    "Obs": "Moto",
+    "Cliente": {
+      "Nombre": "Ema",
+      "Direccion": "roca 500",
+      "Telefono": 3812223982,
+      "DatosRefDireccion": "Depto G"
+    },
+    "Estado": 0,
+    "Cadete": null
+  },
+  {
+    "Nro": 3,
+    "Obs": "celu",
+    "Cliente": {
+      "Nombre": "Lorena",
+      "Direccion": "roca 300",
+      "Telefono": 3812223312,
+      "DatosRefDireccion": "Depto F"
+    },
+    "Estado": 0,
+    "Cadete": null
+  }
+]
