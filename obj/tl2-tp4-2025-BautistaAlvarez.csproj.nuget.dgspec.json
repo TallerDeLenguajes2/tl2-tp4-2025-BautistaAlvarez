@@ -1,27 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Alumno\\Desktop\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj": {}
+    "E:\\Facultad\\Anio2\\Modulo2\\TallerLenguajeII\\Practica\\TP5\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Alumno\\Desktop\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj": {
+    "E:\\Facultad\\Anio2\\Modulo2\\TallerLenguajeII\\Practica\\TP5\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Alumno\\Desktop\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj",
+        "projectUniqueName": "E:\\Facultad\\Anio2\\Modulo2\\TallerLenguajeII\\Practica\\TP5\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj",
         "projectName": "tl2-tp4-2025-BautistaAlvarez",
-        "projectPath": "C:\\Users\\Alumno\\Desktop\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj",
-        "packagesPath": "C:\\Users\\Alumno\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Alumno\\Desktop\\tl2-tp4-2025-BautistaAlvarez\\obj\\",
+        "projectPath": "E:\\Facultad\\Anio2\\Modulo2\\TallerLenguajeII\\Practica\\TP5\\tl2-tp4-2025-BautistaAlvarez\\tl2-tp4-2025-BautistaAlvarez.csproj",
+        "packagesPath": "C:\\Users\\PC\\.nuget\\packages\\",
+        "outputPath": "E:\\Facultad\\Anio2\\Modulo2\\TallerLenguajeII\\Practica\\TP5\\tl2-tp4-2025-BautistaAlvarez\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Alumno\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\PC\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -47,7 +45,7 @@
           "dependencies": {
             "Swashbuckle.AspNetCore": {
               "target": "Package",
-              "version": "[6.6.2, )"
+              "version": "[9.0.4, )"
             }
           },
           "imports": [
@@ -69,7 +67,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.409/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.410/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

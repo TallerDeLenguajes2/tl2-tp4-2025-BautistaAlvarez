@@ -34,5 +34,56 @@
     },
     "Estado": 0,
     "Cadete": null
+  },
+  {
+    "Nro": 5,
+    "Obs": "coso",
+    "Cliente": {
+      "Nombre": "Natalia",
+      "Direccion": "asda",
+      "Telefono": 35122230,
+      "DatosRefDireccion": "dire"
+    },
+    "Estado": 0,
+    "Cadete": {
+      "Id": 1,
+      "Nombre": "Juan Perez",
+      "Direccion": "Calle 123",
+      "Telefono": 381111111
+    }
+  },
+  {
+    "Nro": 0,
+    "Obs": "string",
+    "Cliente": {
+      "Nombre": "string",
+      "Direccion": "string",
+      "Telefono": 0,
+      "DatosRefDireccion": "string"
+    },
+    "Estado": 0,
+    "Cadete": {
+      "Id": 0,
+      "Nombre": "string",
+      "Direccion": "string",
+      "Telefono": 0
+    }
+  },
+  {
+    "Nro": 7,
+    "Obs": "string",
+    "Cliente": {
+      "Nombre": "string",
+      "Direccion": "string",
+      "Telefono": 123123120,
+      "DatosRefDireccion": "string"
+    },
+    "Estado": 1,
+    "Cadete": {
+      "Id": 1,
+      "Nombre": "Juan Perez",
+      "Direccion": "Calle 123",
+      "Telefono": 381111111
+    }
   }
 ]

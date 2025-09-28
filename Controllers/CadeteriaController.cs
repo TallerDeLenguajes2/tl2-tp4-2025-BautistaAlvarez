@@ -12,7 +12,8 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
         private AccesoADatosCadetes ADCadetes;
         private AccesoADatosPedidos ADPedidos;
 
-        public ClienteController(){//constructor
+        public ClienteController()
+        {//constructor, se inicia cuando se empieza el proyecto, cadeteria se va llenando con los datos de los json
             ADCadeteria = new AccesoADatosCadeteria();
             ADCadetes = new AccesoADatosCadetes();
             ADPedidos = new AccesoADatosPedidos();
@@ -66,7 +67,7 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
         public IActionResult GetCadetes()
         {
             //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
-            
+
             return Ok(cadeteria.Listado);
         }
         [HttpGet("pedidos")]
@@ -99,11 +100,10 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
             return Created($"api/cliente/pedidos/{pedido.Nro}", pedido);
         }
 
-/*
         [HttpPut("asignar")]//revisar
         public IActionResult AsignarPedido(int idPedido, int idCadete)
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
             var pedido = cadeteria.ListaPedidos.FirstOrDefault(p => p.Nro == idPedido);
             var cadete = cadeteria.Listado.FirstOrDefault(c => c.Id == idCadete);
 
@@ -114,29 +114,32 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
             if (pedido.Cadete != null)
                 return BadRequest("Este pedido ya tiene un cadete");
 
-            cadeteria.AsignarCadeteAPedido(idCadete,idPedido);
-            accesoADatosJason.GuardarCadeteria(pathCadeteria,cadeteria);
+            cadeteria.AsignarCadeteAPedido(idCadete, idPedido);
+            //accesoADatosJason.GuardarCadeteria(pathCadeteria,cadeteria);
+            ADPedidos.Guardar(cadeteria.ListaPedidos); //guardo la lista de pedidos en el json de pedidos
             return Ok(pedido);
         }
         [HttpPut("cambiarEstado")]
         public IActionResult CambiarEstadoPedido(int idPedido, int nuevoEstado)
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
             if (!Enum.IsDefined(typeof(EstadoPedido), nuevoEstado))//compruebo si el int es valido para mi enum
                 return BadRequest("Estado invalido");
             var pedido = cadeteria.ListaPedidos.FirstOrDefault(p => p.Nro == idPedido);
 
             if (pedido == null)
                 return NotFound("Pedido no encontrado");
-            
+
             pedido.CambiarEstado((EstadoPedido)nuevoEstado);//le paso un enum del tipo para el cambio
-            accesoADatosJason.GuardarCadeteria(pathCadeteria, cadeteria);
+            //accesoADatosJason.GuardarCadeteria(pathCadeteria, cadeteria);
+            ADPedidos.Guardar(cadeteria.ListaPedidos);
             return Ok(pedido);
         }
+
         [HttpPut("cambiarCadete")]
         public IActionResult CambiarCadetePedido(int idPedido, int idNuevoCadete)
         {
-            Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
+            //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
             var pedido = cadeteria.ListaPedidos.FirstOrDefault(p => p.Nro == idPedido);
             var cadete = cadeteria.Listado.FirstOrDefault(c => c.Id == idNuevoCadete);
 
@@ -145,13 +148,14 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
             if (pedido.Cadete == null)
                 return BadRequest("Este pedido no tiene cadete asignado");
             if (cadete == null)
-                    return NotFound("Cadete no encontrado");
+                return NotFound("Cadete no encontrado");
 
             cadeteria.ReasignarPedido(idPedido, idNuevoCadete);
-            accesoADatosJason.GuardarCadeteria(pathCadeteria, cadeteria);
+            //accesoADatosJason.GuardarCadeteria(pathCadeteria, cadeteria);
+            ADPedidos.Guardar(cadeteria.ListaPedidos);
             return Ok(pedido);
         }
-        */
+        
     }
 }
 
