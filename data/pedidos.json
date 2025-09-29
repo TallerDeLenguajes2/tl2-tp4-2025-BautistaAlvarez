@@ -1,50 +1,14 @@
 [
   {
     "Nro": 1,
-    "Obs": "Auto",
-    "Cliente": {
-      "Nombre": "Lorena",
-      "Direccion": "roca 300",
-      "Telefono": 3812223312,
-      "DatosRefDireccion": "Depto F"
-    },
-    "Estado": 0,
-    "Cadete": null
-  },
-  {
-    "Nro": 2,
-    "Obs": "Moto",
-    "Cliente": {
-      "Nombre": "Ema",
-      "Direccion": "roca 500",
-      "Telefono": 3812223982,
-      "DatosRefDireccion": "Depto G"
-    },
-    "Estado": 0,
-    "Cadete": null
-  },
-  {
-    "Nro": 3,
     "Obs": "celu",
     "Cliente": {
-      "Nombre": "Lorena",
-      "Direccion": "roca 300",
-      "Telefono": 3812223312,
-      "DatosRefDireccion": "Depto F"
+      "Nombre": "Marcelo",
+      "Direccion": "Te agachas",
+      "Telefono": 3815554632,
+      "DatosRefDireccion": "Y lo conoces"
     },
-    "Estado": 0,
-    "Cadete": null
-  },
-  {
-    "Nro": 5,
-    "Obs": "coso",
-    "Cliente": {
-      "Nombre": "Natalia",
-      "Direccion": "asda",
-      "Telefono": 35122230,
-      "DatosRefDireccion": "dire"
-    },
-    "Estado": 0,
+    "Estado": 1,
     "Cadete": {
       "Id": 1,
       "Nombre": "Juan Perez",
@@ -53,30 +17,13 @@
     }
   },
   {
-    "Nro": 0,
-    "Obs": "string",
+    "Nro": 2,
+    "Obs": "auto",
     "Cliente": {
-      "Nombre": "string",
-      "Direccion": "string",
-      "Telefono": 0,
-      "DatosRefDireccion": "string"
-    },
-    "Estado": 0,
-    "Cadete": {
-      "Id": 0,
-      "Nombre": "string",
-      "Direccion": "string",
-      "Telefono": 0
-    }
-  },
-  {
-    "Nro": 7,
-    "Obs": "string",
-    "Cliente": {
-      "Nombre": "string",
-      "Direccion": "string",
-      "Telefono": 123123120,
-      "DatosRefDireccion": "string"
+      "Nombre": "Marcelo",
+      "Direccion": "Te agachas",
+      "Telefono": 3815554632,
+      "DatosRefDireccion": "Y lo conoces"
     },
     "Estado": 1,
     "Cadete": {

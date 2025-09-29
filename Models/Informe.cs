@@ -16,7 +16,7 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models
             PromedioEnvios = promedioEnv;
             ListadoDeInformeCadete = lista;
         }
-
+/*
         public void AgregarInformeCadete(InformeCadete info)
         {
             ListadoDeInformeCadete.Add(info);
@@ -24,8 +24,8 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models
         public void EstablecerListadoInforme(List<InformeCadete> lista) {
             ListadoDeInformeCadete = lista;
         }
-
-}
+*/
+    }
 
     public class InformeCadete
     {

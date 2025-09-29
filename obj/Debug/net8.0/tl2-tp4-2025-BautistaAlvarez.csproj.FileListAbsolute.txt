@@ -109,3 +109,4 @@ E:\Facultad\Anio2\Modulo2\TallerLenguajeII\Practica\TP5\tl2-tp4-2025-BautistaAlv
 E:\Facultad\Anio2\Modulo2\TallerLenguajeII\Practica\TP5\tl2-tp4-2025-BautistaAlvarez\obj\Debug\net8.0\tl2-tp4-2025-BautistaAlvarez.pdb
 E:\Facultad\Anio2\Modulo2\TallerLenguajeII\Practica\TP5\tl2-tp4-2025-BautistaAlvarez\obj\Debug\net8.0\tl2-tp4-2025-BautistaAlvarez.genruntimeconfig.cache
 E:\Facultad\Anio2\Modulo2\TallerLenguajeII\Practica\TP5\tl2-tp4-2025-BautistaAlvarez\obj\Debug\net8.0\ref\tl2-tp4-2025-BautistaAlvarez.dll
+E:\Facultad\Anio2\Modulo2\TallerLenguajeII\Practica\TP5\tl2-tp4-2025-BautistaAlvarez\bin\Debug\net8.0\data\informe.json

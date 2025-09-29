@@ -11,12 +11,15 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
         private AccesoADatosCadeteria ADCadeteria;
         private AccesoADatosCadetes ADCadetes;
         private AccesoADatosPedidos ADPedidos;
+        private AccesoADatosInforme ADInforme;//esto lo agrego yo para generar informe
 
         public ClienteController()
         {//constructor, se inicia cuando se empieza el proyecto, cadeteria se va llenando con los datos de los json
             ADCadeteria = new AccesoADatosCadeteria();
-            ADCadetes = new AccesoADatosCadetes();
+            ADCadetes = new AccesoADatosCadetes();//inicializo los objetos para usar sus funciones
             ADPedidos = new AccesoADatosPedidos();
+
+            ADInforme = new AccesoADatosInforme();
 
             cadeteria = ADCadeteria.Obtener();
             cadeteria.SetListaCadetes(ADCadetes.Obtener());
@@ -81,7 +84,9 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
         public IActionResult GetInforme()
         {
             //Cadeteria cadeteria = accesoADatosJason.CargarCadeteria(pathCadeteria); //leo el archivo
-            return Ok(cadeteria.GenerarInforme());
+            Informe informe = cadeteria.GenerarInforme();
+            ADInforme.Guardar(informe);
+            return Ok(informe);
         }
 
         [HttpPost("agregar")]
@@ -93,8 +98,9 @@ namespace tl2_tp4_2025_BautistaAlvarez.Controllers {
 
             if (cadeteria.ListaPedidos.Any(p => p.Nro == pedido.Nro))
                 return BadRequest("Ya existe el pedido");
-            pedido.CambiarEstado(EstadoPedido.Pendiente);//aseguro que cuando llegue el pedido este en pendiente
-            cadeteria.ListaPedidos.Add(pedido);
+
+            cadeteria.AgregarPedido(pedido); //esto ademas de agregar pedido, le da su numero de pedido, el estado y cadete correspondiente (iniciado en 0 o null)
+
             ADPedidos.Guardar(cadeteria.ListaPedidos);
             //accesoADatosJason.GuardarCadeteria(pathCadeteria,cadeteria);
             return Created($"api/cliente/pedidos/{pedido.Nro}", pedido);

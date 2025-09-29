@@ -24,7 +24,8 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models{
             this.Listado = Listado;
         }
 
-        public void SetListaPedidos(List<Pedido> ListaPedidos){
+        public void SetListaPedidos(List<Pedido> ListaPedidos)
+        {
             this.ListaPedidos = ListaPedidos;
         }
 
@@ -52,7 +53,7 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models{
             const float MONTO_POR_ENVIO = 500;
             foreach (var pedido in ListaPedidos)//si el pedido no tiene cadete no hace nada
             {
-                if (pedido.Cadete!=null && pedido.Cadete.Id == idCadete && pedido.Estado == EstadoPedido.Entregado)
+                if (pedido.Cadete != null && pedido.Cadete.Id == idCadete && pedido.Estado == EstadoPedido.Entregado)
                 {
                     cobroCadete += MONTO_POR_ENVIO;
                 }
@@ -104,7 +105,7 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models{
             Informe info = new Informe(TotalEnvios, montoTotal, promedio, listadoInforme);
             return info;
         }
-        
+
         public void ReasignarPedido(int numeroPedido, int idCadeteNuevo)
         {
 
@@ -115,9 +116,9 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models{
 
             pedidoBuscado.SetCadete(cadeteBuscado);//del pedido uso la funcion setcadete para asignarle el nuevo cadete
 
-            
+
         }
-    //tp3
+        //tp3
         public string MostrarCadetes()
         {
             string Cadetes = "Listado de nombre e Id de los cadetes";
@@ -126,6 +127,15 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models{
                 Cadetes += $"Nombre: {cadete.Nombre} ID {cadete.Id}";
             }
             return Cadetes;
+        }
+
+        public void AgregarPedido(Pedido pedido)
+        {
+            pedido.CambiarEstado(EstadoPedido.Pendiente);//aseguro que cuando llegue el pedido este en pendiente
+            pedido.VaciarCadete();//hago null al cadete ya que es nuevo
+            int nroPedidoNuevo = (ListaPedidos.Any() ? ListaPedidos.Max(p => p.Nro) : 0) + 1;//pregunto si el listado de pedidos tiene algun elemento con any, si tiene un elemento devuelvo el numero maximo de nroPedido o sino : 0 y luego + 1, "El ternario (condición ? valorSiTrue : valorSiFalse)"
+            pedido.AsignarNroPedido(nroPedidoNuevo);//le asigno el numero nuevo
+            ListaPedidos.Add(pedido);//lo agrego a la lista
         }
     }
 }

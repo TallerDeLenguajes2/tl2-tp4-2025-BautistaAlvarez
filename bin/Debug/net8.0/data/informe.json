@@ -1,0 +1,22 @@
+{
+  "TotalEnvios": 4,
+  "MontoTotal": 2000,
+  "PromedioEnvios": 1.3333334,
+  "ListadoDeInformeCadete": [
+    {
+      "NombreCadete": "Juan Perez",
+      "CantidadEnvios": 2,
+      "MontoACobrar": 1000
+    },
+    {
+      "NombreCadete": "Maria Gomez",
+      "CantidadEnvios": 1,
+      "MontoACobrar": 500
+    },
+    {
+      "NombreCadete": "Pedro Ruiz",
+      "CantidadEnvios": 1,
+      "MontoACobrar": 500
+    }
+  ]
+}

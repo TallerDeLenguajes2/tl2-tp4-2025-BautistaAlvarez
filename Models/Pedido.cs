@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.Json.Serialization;
 namespace tl2_tp4_2025_BautistaAlvarez.Models
 {
@@ -68,6 +69,15 @@ namespace tl2_tp4_2025_BautistaAlvarez.Models
             {
                 Estado = EstadoPedido.Pendiente;
             }*/
+        }
+
+        public void VaciarCadete()
+        {
+            Cadete = null;
+        }
+        public void AsignarNroPedido(int num)
+        {
+            Nro = num;
         }
 
     }
